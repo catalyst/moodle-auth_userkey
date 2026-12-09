@@ -15,6 +15,7 @@
 // along with Moodle.  If not, see <http://www.gnu.org/licenses/>.
 
 namespace auth_userkey;
+
 defined('MOODLE_INTERNAL') || die();
 
 use advanced_testcase;
